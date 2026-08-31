@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+
+# Environment variables
+python-dotenv
+
+# Validation / settings
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# CORS / HTTP
+httpx
